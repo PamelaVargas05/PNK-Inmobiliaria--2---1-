@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Administrador - PNK Inmobiliaria</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h2>Bienvenido: Administrador</h2>
+    <a href="index.html">Cerrar Sesión</a>
+</header>
+
+<nav>
+    <ul>
+    <li><a href="#usuarios">Gestión de Usuarios</a></li>
+    <li><a href="#propiedades">Gestión de Propiedades</a></li>
+    <li><a href="#perfil">Mi Perfil</a></li>
+    </ul>
+</nav>
+
+<main>
+    <!-- Gestión de Usuarios -->
+    <section id="usuarios">
+    <h3>Gestión de Usuarios</h3>
+    <button onclick="document.getElementById('formUsuario').hidden=false">Agregar Usuario</button>
+    <table>
+        <caption>Usuarios Registrados</caption>
+        <thead>
+        <tr>
+            <th scope="col">ID</th>
+            <th scope="col">Nombre</th>
+            <th scope="col">Rol</th>
+            <th scope="col">Correo</th>
+            <th scope="col">Acciones</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>U001</td>
+            <td>Pamela Díaz</td>
+            <td>Propietario</td>
+            <td>pamela@correo.com</td>
+            <td>
+            <button aria-label="Editar usuario U001">Editar</button>
+            <button aria-label="Eliminar usuario U001">Eliminar</button>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+
+    <!-- Formulario para agregar usuario -->
+    <section id="formUsuario" hidden>
+        <h4>Agregar Usuario</h4>
+        <form>
+        <label for="nombreUsuario">Nombre:</label>
+        <input type="text" id="nombreUsuario" name="nombreUsuario" required>
+
+        <label for="correoUsuario">Correo:</label>
+        <input type="email" id="correoUsuario" name="correoUsuario" required>
+
+        <label for="rolUsuario">Rol:</label>
+        <select id="rolUsuario" name="rolUsuario" required>
+            <option value="">Seleccione...</option>
+            <option>Administrador</option>
+            <option>Propietario</option>
+            <option>Gestor</option>
+        </select>
+
+        <button type="submit">Guardar</button>
+        </form>
+    </section>
+    </section>
+
+    <!-- Gestión de Propiedades -->
+    <section id="propiedades">
+    <h3>Gestión de Propiedades</h3>
+    <button onclick="document.getElementById('formPropiedad').hidden=false">Agregar Propiedad</button>
+    <table>
+        <caption>Propiedades Registradas</caption>
+        <thead>
+        <tr>
+            <th scope="col">ID</th>
+            <th scope="col">Tipo</th>
+            <th scope="col">Precio</th>
+            <th scope="col">Ubicación</th>
+            <th scope="col">Acciones</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>P001</td>
+            <td>Casa</td>
+            <td>$95.000.000</td>
+            <td>La Serena, El Milagro</td>
+            <td>
+            <button aria-label="Editar propiedad P001">Editar</button>
+            <button aria-label="Eliminar propiedad P001">Eliminar</button>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+
+    <!-- Formulario para agregar propiedad -->
+    <section id="formPropiedad" hidden>
+        <h4>Agregar Propiedad</h4>
+        <form>
+        <label for="tipoPropiedad">Tipo:</label>
+        <select id="tipoPropiedad" name="tipoPropiedad" required>
+            <option>Casa</option>
+            <option>Departamento</option>
+            <option>Parcela</option>
+            <option>Oficina</option>
+        </select>
+
+        <label for="precioPropiedad">Precio:</label>
+        <input type="number" id="precioPropiedad" name="precioPropiedad" required>
+
+        <label for="ubicacionPropiedad">Ubicación:</label>
+        <input type="text" id="ubicacionPropiedad" name="ubicacionPropiedad" required>
+
+        <button type="submit">Guardar</button>
+        </form>
+    </section>
+    </section>
+
+    <!-- Perfil Administrador -->
+    <section id="perfil">
+    <h3>Mi Perfil</h3>
+    <form>
+        <label for="nombreAdmin">Nombre:</label>
+        <input type="text" id="nombreAdmin" name="nombreAdmin">
+
+        <label for="correoAdmin">Correo:</label>
+        <input type="email" id="correoAdmin" name="correoAdmin">
+
+        <label for="telefonoAdmin">Teléfono:</label>
+        <input type="tel" id="telefonoAdmin" name="telefonoAdmin">
+
+        <button type="submit">Actualizar</button>
+    </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 PNK Inmobiliaria - Todos los derechos reservados</p>
+</footer>
+</body>
+</html>

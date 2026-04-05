@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publicar Inmueble - PNK Inmobiliaria</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>PNK Inmobiliaria</h1>
+    <nav aria-label="Menú principal">
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="registro-propietario.html">Registrar Propietario</a></li>
+        <li><a href="registro-gestor.html">Registrar Gestor</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="publicar-inmueble">
+    <h2>Publicar Inmueble</h2>
+    <form aria-label="Formulario de publicación de inmueble">
+        <label for="tipo">Tipo de Propiedad:</label>
+        <select id="tipo" name="tipo" required>
+        <option>Casa</option>
+        <option>Departamento</option>
+        <option>Parcela</option>
+        <option>Oficina</option>
+        </select>
+
+        <label for="dormitorios">Dormitorios:</label>
+        <input type="number" id="dormitorios" name="dormitorios" min="0" required>
+
+        <label for="banos">Baños:</label>
+        <input type="number" id="banos" name="banos" min="0" required>
+
+        <label for="area">Área Construida (m²):</label>
+        <input type="number" id="area" name="area" min="0" required>
+
+        <label for="areaTotal">Área Total del Terreno (m²):</label>
+        <input type="number" id="areaTotal" name="areaTotal" min="0" required>
+
+        <label for="precioUF">Precio (UF):</label>
+        <input type="number" id="precioUF" name="precioUF" min="0" required>
+
+        <label for="precioCLP">Precio ($ CLP):</label>
+        <input type="number" id="precioCLP" name="precioCLP" min="0" required>
+
+        <label for="ubicacion">Ubicación:</label>
+        <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej: La Serena, El Milagro" required>
+
+        <label for="fechaPublicacion">Fecha de Publicación:</label>
+        <input type="date" id="fechaPublicacion" name="fechaPublicacion" required>
+
+        <label for="descripcion">Descripción:</label>
+        <textarea id="descripcion" name="descripcion" rows="4" placeholder="Ingrese una descripción detallada"></textarea>
+
+        <fieldset>
+        <legend>Extras</legend>
+        <input type="checkbox" id="bodega" name="extras" value="Bodega">
+        <label for="bodega">Bodega</label>
+
+        <input type="checkbox" id="piscina" name="extras" value="Piscina">
+        <label for="piscina">Piscina</label>
+
+        <input type="checkbox" id="estacionamiento" name="extras" value="Estacionamiento">
+        <label for="estacionamiento">Estacionamiento</label>
+
+        <input type="checkbox" id="cocina" name="extras" value="Cocina amoblada">
+        <label for="cocina">Cocina amoblada</label>
+
+        <input type="checkbox" id="logia" name="extras" value="Logia">
+        <label for="logia">Logia</label>
+
+        <input type="checkbox" id="antejardin" name="extras" value="Antejardín">
+        <label for="antejardin">Antejardín</label>
+
+        <input type="checkbox" id="patio" name="extras" value="Patio trasero">
+        <label for="patio">Patio trasero</label>
+        </fieldset>
+
+        <label for="imagenes">Fotografías (1 a 10):</label>
+        <input type="file" id="imagenes" name="imagenes" accept="image/*" multiple required>
+
+        <!-- Galería de miniaturas -->
+        <div id="galeria"></div>
+
+        <button type="submit">Publicar Inmueble</button>
+    </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 PNK Inmobiliaria - Todos los derechos reservados</p>
+</footer>
+
+<script>
+  // Script para mostrar miniaturas de imágenes
+    document.getElementById("imagenes").addEventListener("change", function(event) {
+    const galeria = document.getElementById("galeria");
+    galeria.innerHTML = ""; // limpiar galería
+    const archivos = event.target.files;
+
+    for (let i = 0; i < archivos.length; i++) {
+        const archivo = archivos[i];
+        const lector = new FileReader();
+
+        lector.onload = function(e) {
+        const img = document.createElement("img");
+        img.src = e.target.result;
+        img.alt = "Foto de inmueble " + (i+1);
+        img.classList.add("miniatura");
+        galeria.appendChild(img);
+        };
+
+        lector.readAsDataURL(archivo);
+    }
+    });
+</script>
+</body>
+</html>

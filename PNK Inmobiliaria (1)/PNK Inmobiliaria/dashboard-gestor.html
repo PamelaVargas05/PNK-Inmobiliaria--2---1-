@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Gestor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+    <h2>Bienvenido: Gestor Inmobiliario Free</h2>
+    <a href="index.html">Cerrar Sesión</a>
+</header>
+
+<nav>
+    <ul>
+    <li><a href="#captadas">Propiedades Captadas</a></li>
+    <li><a href="#disponibles">Propiedades Disponibles</a></li>
+    <li><a href="#comisiones">Comisiones</a></li>
+    <li><a href="#perfil">Mi Perfil</a></li>
+    </ul>
+</nav>
+
+<main>
+<section id="captadas">
+    <h3>Propiedades Captadas</h3>
+    <button>Agregar Propiedad Captada</button>
+    <table>
+    <caption>Propiedades Captadas</caption>
+    <thead>
+    <tr>
+        <th>ID</th><th>Tipo</th><th>Precio</th><th>Acciones</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>G001</td><td>Casa</td><td>$95.000.000</td>
+        <td><button>Editar</button><button>Eliminar</button></td>
+    </tr>
+    </tbody>
+    </table>
+</section>
+
+<section id="disponibles">
+    <h3>Propiedades Disponibles en Plataforma</h3>
+    <table>
+    <caption>Propiedades Disponibles en Plataforma</caption>
+    <thead>
+    <tr>
+        <th>ID</th><th>Tipo</th><th>Precio</th><th>Acción</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>C0125457</td><td>Casa</td><td>$154.000.000</td>
+        <td><button>Ofertar con PENKA_ID</button></td>
+    </tr>
+    </tbody>
+    </table>
+</section>
+
+<section id="perfil">
+    <h3>Mi Perfil</h3>
+    <form>
+    <label for="correo">Correo:</label><input type="email" id="correo">
+    <label for="telefono">Teléfono:</label><input type="tel" id="telefono">
+    <label for="certificado">Certificado de Antecedentes:</label><input type="file" id="certificado">
+    <button>Actualizar</button>
+    </form>
+</section>
+</main>
+</body>
+</html>

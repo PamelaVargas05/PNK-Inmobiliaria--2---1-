@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Inmueble - PNK Inmobiliaria</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+    <h1>PNK Inmobiliaria</h1>
+    <a href="index.html">Volver al Inicio</a>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav>
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="registro-propietario.html">Registrar Propietario</a></li>
+        <li><a href="registro-gestor.html">Registrar Gestor</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="dashboard-admin.html">Dashboard</a></li>
+        <li><a href="publicar-inmueble.html">Publicar Inmueble</a></li>
+    </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+    <!-- Buscador -->
+    <section>
+        <h2>Buscar Propiedad</h2>
+        <form aria-label="Formulario de búsqueda de propiedades">
+        <label for="provincia">Provincia:</label>
+        <input type="text" id="provincia" name="provincia" placeholder="Ej: Elqui">
+
+        <label for="comuna">Comuna:</label>
+        <input type="text" id="comuna" name="comuna" placeholder="Ej: La Serena">
+
+        <label for="sector">Sector:</label>
+        <input type="text" id="sector" name="sector" placeholder="Ej: El Milagro">
+
+        <button type="submit">Buscar</button>
+        </form>
+    </section>
+
+    <!-- Resultados en cards -->
+    <section class="cards">
+        <article class="card">
+        <img src="img/casa1.jpg" alt="Casa Sector El Milagro">
+        <h3>Cód: C0125457</h3>
+        <p>Casa Sector El Milagro, La Serena</p>
+        <p><strong>Precio:</strong> $154.000.000</p>
+        <a href="detalle-propiedad1.html">Quiero saber más</a>
+        </article>
+
+        <article class="card">
+        <img src="img/casa2.jpg" alt="Departamento Centro La Serena">
+        <h3>Cód: D045879</h3>
+        <p>Departamento Centro, La Serena</p>
+        <p><strong>Precio:</strong> $98.000.000</p>
+        <a href="detalle-propiedad2.html">Quiero saber más</a>
+        </article>
+
+        <article class="card">
+        <img src="img/terreno1.jpg" alt="Terreno en Cerro Grande">
+        <h3>Cód: T078954</h3>
+        <p>Terreno en Cerro Grande, La Serena</p>
+        <p><strong>Precio:</strong> $60.000.000</p>
+        <a href="detalle-propiedad3.html">Quiero saber más</a>
+        </article>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+    <p>&copy; 2026 PNK Inmobiliaria - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
